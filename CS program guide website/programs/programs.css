@@ -1,0 +1,82 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: rgb(255, 255, 255);
+    margin: 0;
+    padding: 0;
+}
+section {
+    justify-self: center;
+    width: 95%;
+    max-width: 60rem;
+    margin: 10px;
+    padding: 1rem;
+    margin-top: 5rem;
+    border-radius: 20px;
+    box-shadow: #7da0ce42 0px 0px 10px 2px;
+}
+/** Navigations **/
+.navigations {
+    z-index: 10;
+    position: sticky;
+    width: 100%;
+    top: 0;
+}
+.links {
+    background-color: #052659;
+    height: 3.5rem;  
+
+}
+.navButtons {
+    z-index: 11;
+    padding: 10px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+.navButtons {
+    display: flex;
+    gap: 7px;
+}
+.navBtn {
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 10px;
+    transition: ease 0.5s;
+}
+.navBtn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(to right,#092346,#233f65);
+}
+.navBtn:active {
+    transform: scale(1.08);
+    background: linear-gradient(to right,#233f65,#092346);
+}
+
+/** Home **/
+.cube {
+    display: block;
+    width: 3rem;
+    height: 2rem;
+    background-color: rgba(120, 0, 0, 0.849);
+    z-index: 10;
+    position: fixed;
+    top: 0;
+    left: 1rem;
+    border-radius: 0 0 5px 5px;
+    transition: ease 0.8s;
+    display: flex;
+}
+.cube:hover {
+    height: 4.5rem;
+}
+#home {
+    color: rgba(185, 50, 50, 0.557);
+    position: relative;
+    display: flex;
+    left: 0px;
+    transform: translate(0,100%);
+
+}
